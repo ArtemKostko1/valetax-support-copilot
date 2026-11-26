@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Runtime and generated data
+data/kb/
+data/index/
+benchmark/reports/
+evaluation/reports/
+
+# Temporary files
+tmp/
+temp/
+.cache/
+.review-evidence/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
